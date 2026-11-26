@@ -1,4 +1,4 @@
-- 👋 Hi, I’m Sim Chou
+- 👋 Hi, I’m Sim Zhou
 - 🎖️ Contributor of Apache Doris/Apache Seatunnel
 - 👀 I’m interested in OLAP
 - 📫 How to reach me 466902955@qq.com
